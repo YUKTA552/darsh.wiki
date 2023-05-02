@@ -1,5 +1,3 @@
-* _**DARSHAN PARAPPAGOUDAR**_
+
 * _**YUKTA SANNAKKI**_
 * _**ANKITA SANNAKKI**_
-* _**AISHWARYA S**_
-* _**SOORYA**_
